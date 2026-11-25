@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FALAH Technologies — Build Smarter. Grow Faster.</title>
+<meta name="description" content="أنظمة محاسبية وإدارية متكاملة في دمشق: صالات رياضية، مطاعم، معاهد، ملاعب، كاشير ومستودعات. تعمل أوفلاين أو عبر الشبكة الداخلية أو سحابياً.">
+<meta property="og:title" content="FALAH Technologies — Build Smarter. Grow Faster.">
+<meta property="og:description" content="إذا كنت صاحب مشروع، صغيراً كان أو كبيراً، فنحن لك: أنظمة محاسبية سهلة تضبط أرباحك وتمنع الهدر المالي.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_SY">
+<meta name="theme-color" content="#09090b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050506'/%3E%3Csvg x='10' y='10' width='44' height='44' viewBox='458 154 384 385'%3E%3Cpath d='M502 158H838L767 232H592V262H735L648 352H592V405L502 495Z' fill='%23F6B12B'/%3E%3Cpath d='M456 158H480V517L456 535Z' fill='%23F6B12B'/%3E%3C/svg%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"FALAH Technologies","description":"أنظمة محاسبية وإدارية (ERP) للمنشآت التجارية","telephone":"+963988003929","address":{"@type":"PostalAddress","addressLocality":"Damascus","addressCountry":"SY"},"founder":{"@type":"Person","name":"Mohamed Qusay Fallah","jobTitle":"Full-Stack ERP Developer","alumniOf":["Syrian Virtual University","Damascus University"]},"sameAs":["https://www.facebook.com/profile.php?id=61595789527212","https://github.com/MohammedQusai","https://www.linkedin.com/in/mohammedqusaiflah","https://mavenshowcase.com/profile/18f1b390-5091-7032-6024-f618216d8fcc"]}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Almarai:wght@700;800&display=swap">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.453.0/dist/umd/lucide.min.js"></script>
+<style>
+  :root { color-scheme: dark; box-sizing: border-box; padding-bottom: env(safe-area-inset-bottom, 0px); }
+  html { scroll-behavior: smooth; scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 76px); }
+  body { margin: 0; background: #09090b; color: #f4f4f5; font-family: 'Cairo', system-ui, sans-serif; }
+  svg.lucide { width: 1.15em; height: 1.15em; flex-shrink: 0; }
+  .ic svg.lucide { width: 1.5rem; height: 1.5rem; }
+  #tabbar svg.lucide { width: 1.3rem; height: 1.3rem; }
+  #tabbar [aria-current] { box-shadow: inset 0 2px 0 #f59e0b; }
+  .pg { animation: pg .35s ease; }
+  @keyframes pg { from { opacity: 0; transform: translateY(10px); } }
+  @media (min-width: 1024px) { #fab { bottom: calc(env(safe-area-inset-bottom, 0px) + 1rem) !important; } }
+  @media (prefers-reduced-motion: reduce) { .pg { animation: none; } }
+  #mockSlides { display: grid; }
+  .slide { grid-area: 1 / 1; align-self: start; transition: opacity .4s ease, transform .4s ease; }
+  .slide:not(.on) { opacity: 0; visibility: hidden; transform: translateX(14px); }
+  #mockProg.run { animation: prog 10s linear forwards; }
+  @keyframes prog { from { width: 0; } to { width: 100%; } }
+  @media (prefers-reduced-motion: reduce) { .slide { transition: none; } #mockProg { display: none; } }
+  .xl svg.lucide { width: 3.5rem; height: 3.5rem; }
+  h1, h2 { font-family: 'Almarai', 'Cairo', sans-serif; font-weight: 800; }
+  .rv { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease, border-color .25s; }
+  .rv.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; transition: none; } }
+  .card { background: rgba(24,24,27,.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid #27272a; transition: all .25s; }
+  .card:hover { border-color: rgba(245,158,11,.5); }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; border-radius:.75rem; padding:.7rem 1.4rem; font-weight:700; transition: all .2s; }
+  .btn:focus-visible, .field:focus-visible { outline: 2px solid #fcd34d; outline-offset: 2px; }
+  .gold { background:#f59e0b; color:#09090b; } .gold:hover { background:#fbbf24; }
+  .ghost { border:1px solid #3f3f46; } .ghost:hover { border-color: rgba(245,158,11,.6); color:#fbbf24; }
+  .wa { background:#10b981; color:#022c22; } .wa:hover { background:#34d399; }
+  .field { font: inherit; font-size:16px; width:100%; border-radius:.75rem; border:1px solid #3f3f46; background:#09090b; padding:.75rem 1rem; color:#f4f4f5; }
+  .field:focus { border-color:#f59e0b; outline:none; }
+  .bar { transform-origin: bottom; animation: grow .9s ease-out both; }
+  @keyframes grow { from { transform: scaleY(0); } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .bar { animation:none; } }
+</style>
+</head>
+<body class="antialiased">
+
+<script>
+  /* ========== ⚙️ الإعدادات ========== */
+  const WA_NUMBER = "963988003929";
+  const LINKS = {
+    facebook: "https://www.facebook.com/profile.php?id=61595789527212&mibextid=ZbWKwL",
+    github: "https://github.com/MohammedQusai",
+    linkedin: "https://www.linkedin.com/in/mohammedqusaiflah",
+    maven: "https://mavenshowcase.com/profile/18f1b390-5091-7032-6024-f618216d8fcc",
+  };
+  const wa = (t) => `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(t)}`;
+
+  /* ========== ربط Google Sheet ==========
+     الأعمدة (الصف الأول): id, title, en, icon, status, category, price, description, about,
+       features, services, images, demoUrl, show, order
+     - features / services / images: افصل بين العناصر بالرمز |  (أو بسطر جديد)
+     - images: روابط صور مباشرة (https://...) أو images/اسم.png إذا رفعت مجلد images مع الموقع
+     - status: ready أو soon   |  show: اكتب no لإخفاء الصف   |  order: رقم الترتيب
+     - demoUrl: رابط النسخة التجريبية (إن تُرك فارغاً يفتح الزر واتساب لطلب المعاينة)
+     انشر الورقة: ملف > مشاركة > نشر على الويب > اختر الورقة والصيغة CSV، والصق الرابط هنا.
+     (يدعم أيضاً روابط opensheet.elk.sh بصيغة JSON). يعمل على استضافتك الحقيقية فقط. */
+  const GOOGLE_SHEET_URL = "";
+
+  /* ========== الأنظمة الخمسة ==========
+     demoUrl: ضع هنا رابط المعاينة الحية لكل نظام. إذا تُرك فارغاً يفتح الزر واتساب لطلب المعاينة.
+     (هذه البيانات الافتراضية تُستخدم إذا لم يُربط Google Sheet أو تعذّر جلبه) */
+  const SYSTEMS = [
+    { icon:"dumbbell", title:"نظام إدارة الصالات والأندية الرياضية", en:"Gym & Fitness ERP", demoUrl:"",
+      desc:"إدارة شاملة للاشتراكات واللاعبين مع رقابة مالية صارمة تمنع التلاعب وتحفظ حق صاحب العمل.",
+      features:["إدارة الاشتراكات واللاعبين","صلاحيات متعددة (مدير عام / محاسب)","منع التلاعب وحذف الفواتير","حساب الديون والأقساط تلقائياً","تنبيه انتهاء الاشتراك عبر واتساب بضغطة زر","رسوم بيانية للأرباح وتقارير أداء الموظفين"],images: ["images/gym-1.jpeg","images/gym-2.jpeg"] },
+    { icon:"utensils-crossed", title:"نظام إدارة المطاعم والكافيهات", en:"Restaurant & Cafe POS", demoUrl:"",
+      desc:"طلبات سريعة بين الصالة والسفري والدليفري، مع فاتورة للزبون وأخرى للمطبخ بدقة المحاسب.",
+      features:["طلبات صالة وسفري ودليفري","تقسيم الطاولات","طباعة فواتير الكاشير والمطبخ (Thermal)","تتبع المخزون والمواد الأولية","إغلاق الصندوق اليومي بدقة"] },
+    { icon:"graduation-cap", title:"نظام إدارة المعاهد التعليمية والدورات", en:"Academy & Institute ERP", demoUrl:"",
+      desc:"سجلات الطلاب والأساتذة والحصص والأقساط في مكان واحد، مع مستحقات الأساتذة محسوبة تلقائياً.",
+      features:["سجلات الطلاب والأساتذة","جدولة الحصص والقاعات","الأقساط الشهرية والدفعات المتبقية","حساب نسب ومستحقات الأساتذة","تقارير مالية شاملة"] },
+    { icon:"trophy", title:"نظام إدارة الملاعب السداسية والبطولات", en:"Stadiums & Leagues System", demoUrl:"",
+      desc:"حجوزات بالساعة بلا تضارب، ودوريات متزامنة بقرعة عشوائية، وصندوق مالي مضبوط.",
+      features:["حجز الساعات ومنع التضارب","دوريات متزامنة وقرعة عشوائية للفرق","إدارة الاشتراكات الشهرية","إيرادات الكافتيريا والصندوق"] },
+    { icon:"scan-barcode", title:"نظام الكاشير وإدارة المستودعات", en:"POS & Inventory Management", demoUrl:"",
+      desc:"نقطة بيع سريعة مع جرد دقيق للمستودعات، وصافي أرباح محسوب بالليرة.",
+      features:["قارئ الباركود","طباعة الفواتير والإيصالات","جرد المستودعات وتنبيه نقص المواد","إدارة الموردين والزبائن","حساب صافي الأرباح"] },
+  
+    { icon:"pill", status:"soon", title:"نظام إدارة الصيدليات", en:"Pharmacy Management System", demoUrl:"",
+      desc:"مخزون الأدوية وتواريخ انتهائها في مكان واحد، مع باركود ونقطة بيع سريعة.",
+      features:["تقرير الأدوية التي قاربت على الانتهاء","جرد المخزون","قارئ الباركود","نقاط البيع POS","إدارة الموردين والمبيعات"] },
+    { icon:"stethoscope", status:"soon", title:"نظام إدارة العيادات والمراكز الطبية", en:"Clinic Management System", demoUrl:"",
+      desc:"حجوزات منظمة بدل الفوضى، وسجل مرضى يوفّر على السكرتارية التسجيل اليدوي.",
+      features:["سجل المرضى","حجز المواعيد (Appointments)","متابعة تواريخ المراجعة","تنظيم عمل السكرتارية","تقارير مالية"] },
+    { icon:"car", status:"soon", title:"نظام إدارة مغاسل السيارات وورشات الصيانة", en:"Car Wash & Workshop System", demoUrl:"",
+      desc:"اعرف أي سيارة تم العمل عليها ومن الموظف الذي نفّذ الخدمة، وقلّل تلاعب العمال.",
+      features:["ربط كل سيارة بخدمتها (غسيل، تلميع، صيانة)","إدارة الورديات","معرفة الموظف المنفّذ لكل سيارة","تقارير يومية"] },
+    { icon:"building-2", status:"soon", title:"نظام إدارة العقارات والإيجارات", en:"Real Estate Management", demoUrl:"",
+      desc:"متابعة المستأجرين وعقود الإيجار والدفعات الشهرية والمتأخرين عن السداد.",
+      features:["سجل المستأجرين","عقود الإيجار","الدفعات الشهرية","متابعة المتأخرين","تقارير التحصيل"] },
+    { icon:"school", status:"soon", title:"نظام إدارة المدارس والمعاهد الصغيرة", en:"School ERP", demoUrl:"",
+      desc:"ربط الطالب بوليّ أمره، وحساب الأقساط، ومتابعة العلامات وطباعة الشهادات.",
+      features:["ربط الطالب بوليّ الأمر","الأقساط","العلامات والدرجات","طباعة الشهادات","إدارة الصفوف"] },
+  ];
+  const INFRA = [
+    ["monitor","نسخ سطح مكتب أوفلاين","Offline Desktop Apps","تعمل بسرعة فائقة واستقرار تام بدون اتصال بالإنترنت، مع حماية عالية ونسخ احتياطي آمن للبيانات."],
+    ["network","الربط عبر الشبكة الداخلية","Local Network — LAN","اربط عشرات الأجهزة (كاشير، إدارة، مطبخ، كوتشات) داخل المنشأة عبر راوتر واحد بدون أي تكلفة إنترنت."],
+    ["cloud","نسخ سيرفر سحابية مدفوعة","Cloud Server Edition","تابع أرباحك وفروعك لحظة بلحظة من أي مكان في العالم عبر الهاتف أو الحاسوب."],
+    ["printer","طباعة الفواتير والتقارير","Professional Printing","دعم كامل لطابعات الكاشير الحرارية وتصدير التقارير المالية والإدارية بصيغة PDF للطباعة والأرشفة."],
+  ];
+</script>
+
+<!-- Navbar -->
+<header class="fixed inset-x-0 top-0 z-50 border-b border-zinc-800 bg-zinc-950/80 backdrop-blur-md" style="padding-top:env(safe-area-inset-top,0px)">
+  <nav class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3">
+    <a href="#home" class="flex items-center gap-2.5">
+      <svg class="h-9 w-9 shrink-0" viewBox="458 154 384 385" role="img" aria-label="FALAH"><defs><linearGradient id="fg" gradientUnits="userSpaceOnUse" x1="0" y1="158" x2="0" y2="535"><stop offset="0" stop-color="#F0DA82"/><stop offset=".25" stop-color="#C79A3A"/><stop offset=".415" stop-color="#8B5A16"/><stop offset=".425" stop-color="#B98A32"/><stop offset=".75" stop-color="#E6C560"/><stop offset="1" stop-color="#F6E49A"/></linearGradient></defs><path d="M502 158H838L767 232H592V262H735L648 352H592V405L502 495Z" fill="url(#fg)"/><path d="M462 158H478V520L462 535Z" fill="url(#fg)"/></svg><span class="flex flex-col leading-none" dir="ltr"><span class="text-lg font-extrabold tracking-wide" style="color:#F6B12B">FALAH</span><span class="mt-1 text-[9px] font-semibold tracking-[.34em] text-zinc-100">TECHNOLOGIES</span></span>
+      
+    </a>
+    <ul class="hidden items-center gap-5 text-sm text-zinc-300 lg:flex">
+      <li><a class="hover:text-amber-400" href="#home">الرئيسية</a></li>
+      <li><a class="hover:text-amber-400" href="#systems">أنظمتنا المحاسبية</a></li>
+      <li><a class="hover:text-amber-400" href="#solutions">الحلول والأمان</a></li>
+      <li><a class="hover:text-amber-400" href="#founder">من نحن</a></li>
+      <li><a class="hover:text-amber-400" href="#contact">تواصل معنا</a></li>
+    </ul>
+    <a data-wa="مرحباً، أرغب بطلب استشارة أو نسخة تجريبية من أنظمتكم." class="btn gold hidden !py-2 text-sm lg:inline-flex">💬 اطلب استشارة أو نسخة تجريبية</a>
+    <button id="menuBtn" class="grid h-10 w-10 place-items-center rounded-lg border border-zinc-800 text-zinc-200 lg:hidden" aria-label="القائمة" aria-expanded="false" aria-controls="mobileMenu"><i data-lucide="menu"></i></button>
+  </nav>
+  <div id="mobileMenu" hidden class="border-t border-zinc-800 px-5 pb-5 pt-3 lg:hidden">
+    <ul class="divide-y divide-zinc-800/70 text-base">
+      <li><a class="block py-3" href="#home">الرئيسية</a></li>
+      <li><a class="block py-3" href="#systems">أنظمتنا</a></li>
+      <li><a class="block py-3" href="#solutions">الحلول والأمان</a></li>
+      <li><a class="block py-3" href="#founder">من نحن</a></li>
+      <li><a class="block py-3" href="#contact">تواصل معنا والأسئلة الشائعة</a></li>
+    </ul>
+    <a data-wa="مرحباً، أرغب بطلب استشارة أو نسخة تجريبية من أنظمتكم." class="btn gold mt-3 w-full !py-3.5 text-sm">💬 اطلب استشارة أو نسخة تجريبية</a>
+  </div>
+</header>
+
+<main>
+<div data-page="home" style="padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem)">
+<!-- Hero -->
+<section id="home" class="relative overflow-hidden px-5 py-6 md:py-10 pt-32 md:pt-40">
+  <div class="pointer-events-none absolute -top-32 right-0 h-96 w-96 rounded-full bg-amber-500/10 blur-3xl"></div>
+  <div class="pointer-events-none absolute bottom-0 left-0 h-80 w-80 rounded-full bg-emerald-500/5 blur-3xl"></div>
+  <div class="relative mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
+    <div>
+      <span class="inline-flex rounded-full border border-amber-500/30 bg-amber-500/10 px-4 py-1.5 text-sm text-amber-300">⚡ لأصحاب المشاريع الصغيرة والكبيرة في سوريا والمنطقة</span>
+      <h1 class="mt-5 text-2xl font-extrabold leading-relaxed sm:text-4xl lg:text-5xl">إذا كنت صاحب مشروع، صغيراً كان أو كبيراً، <span class="text-amber-400">فنحن لك</span></h1>
+      <p class="mt-4 max-w-xl text-base leading-8 text-zinc-300 sm:mt-6 sm:text-lg">من المحل الصغير إلى المنشأة الكبيرة، نبني لك نظاماً محاسبياً يضبط أرباحك ويمنع الهدر المالي، بواجهة سهلة يعمل عليها الجميع دون أي خبرة تقنية. وتختار طريقة التشغيل: أوفلاين بدون إنترنت، أو عبر شبكة داخلية، أو سحابياً.</p>
+      <ul class="mt-5 flex flex-wrap gap-2 text-sm">
+        <li class="flex items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 px-3 py-1.5 text-amber-300"><i data-lucide="store"></i> للمحلات الصغيرة</li>
+        <li class="flex items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 px-3 py-1.5 text-amber-300"><i data-lucide="building-2"></i> للمنشآت الكبيرة</li>
+        <li class="flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1.5 text-emerald-300"><i data-lucide="hand-heart"></i> سهل على الجميع</li>
+      </ul>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#systems" class="btn gold w-full !py-3.5 sm:w-auto">استكشف أنظمتنا <i data-lucide="arrow-left"></i></a>
+        <a data-wa="مرحباً محمد، أود التحدث معك عن نظام لمنشأتي." class="btn ghost w-full !py-3.5 sm:w-auto"><i data-lucide="message-circle"></i> تحدث مع المؤسس عبر واتساب</a>
+      </div>
+    </div>
+
+    <!-- معاينة لوحة التحكم -->
+    <div class="mx-auto w-full max-w-xl"><div class="rounded-t-2xl border border-zinc-700 bg-zinc-800 p-2 shadow-2xl shadow-amber-500/10"><div id="mockBox" class="card rounded-xl p-5" aria-label="معاينة الواجهة">
+      <div class="flex items-center justify-between pb-3">
+        <div id="mockDots" class="flex gap-0.5" role="tablist" aria-label="شاشات المعاينة"></div>
+        <span class="flex items-center gap-2 text-sm text-zinc-400"><span id="mockTitle">لوحة التحكم</span> <span class="rounded-md bg-zinc-800 px-2 py-0.5 text-xs text-amber-300">نموذج توضيحي</span></span>
+      </div>
+      <div class="h-0.5 w-full overflow-hidden bg-zinc-800"><div id="mockProg" class="h-full bg-amber-500/70"></div></div>
+      <div id="mockSlides">
+        <div class="slide">
+      <div class="mt-4 grid grid-cols-3 gap-3 text-center">
+        <div class="rounded-xl border-r-4 border-r-amber-500 bg-zinc-950 p-3"><p class="text-xs text-zinc-400">الإيرادات</p><p class="mt-1 text-lg font-bold text-amber-400" dir="ltr">2.45M</p></div>
+        <div class="rounded-xl border-r-4 border-r-emerald-500 bg-zinc-950 p-3"><p class="text-xs text-zinc-400">الفواتير</p><p class="mt-1 text-lg font-bold text-emerald-400">38</p></div>
+        <div class="rounded-xl border-r-4 border-r-amber-500 bg-zinc-950 p-3"><p class="text-xs text-zinc-400">التنبيهات</p><p class="mt-1 text-lg font-bold text-amber-400">7</p></div>
+      </div>
+      <div class="mt-4 rounded-xl bg-zinc-950 p-4">
+        <p class="text-xs text-zinc-400">أرباح الأسبوع (بيانات تجريبية لتوضيح الواجهة)</p>
+        <div id="bars" class="mt-3 flex h-28 items-end justify-between gap-2" dir="ltr"></div>
+      </div>
+      <ul class="mt-4 space-y-2 text-sm">
+        <li class="flex items-center justify-between rounded-lg bg-zinc-950 px-3 py-2"><span class="flex items-center gap-2 text-zinc-300"><span class="text-emerald-400"><i data-lucide="message-circle"></i></span> اشتراك أحمد ينتهي غداً</span><span class="text-emerald-400">أرسل تنبيه</span></li>
+        <li class="flex items-center justify-between rounded-lg bg-zinc-950 px-3 py-2"><span class="flex items-center gap-2 text-zinc-300"><span class="text-amber-400"><i data-lucide="lock"></i></span> محاولة حذف فاتورة #1042</span><span class="text-amber-400">مرفوضة</span></li>
+      </ul>
+        </div>
+        <div class="slide">
+          <div class="mt-4 grid grid-cols-3 gap-3 text-center">
+            <div class="rounded-xl border-r-4 border-r-emerald-500 bg-zinc-950 p-3"><p class="text-xs text-zinc-400">نشط</p><p class="mt-1 text-lg font-bold text-emerald-400">124</p></div>
+            <div class="rounded-xl border-r-4 border-r-amber-500 bg-zinc-950 p-3"><p class="text-xs text-zinc-400">ينتهي قريباً</p><p class="mt-1 text-lg font-bold text-amber-400">9</p></div>
+            <div class="rounded-xl border-r-4 border-r-zinc-600 bg-zinc-950 p-3"><p class="text-xs text-zinc-400">منتهي</p><p class="mt-1 text-lg font-bold text-zinc-300">17</p></div>
+          </div>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li class="flex items-center justify-between rounded-lg bg-zinc-950 px-3 py-2.5"><span class="text-zinc-300">أحمد — اشتراك شهري</span><span class="rounded-full bg-amber-500/15 px-2.5 py-0.5 text-xs font-bold text-amber-400">ينتهي غداً</span></li>
+            <li class="flex items-center justify-between rounded-lg bg-zinc-950 px-3 py-2.5"><span class="text-zinc-300">سلمى — 3 أشهر</span><span class="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-xs font-bold text-emerald-400">نشط</span></li>
+            <li class="flex items-center justify-between rounded-lg bg-zinc-950 px-3 py-2.5"><span class="text-zinc-300">عمر — اشتراك شهري</span><span class="rounded-full bg-zinc-800 px-2.5 py-0.5 text-xs font-bold text-zinc-300">منتهي</span></li>
+            <li class="flex items-center justify-between rounded-lg bg-zinc-950 px-3 py-2.5"><span class="text-zinc-300">ليلى — اشتراك سنوي</span><span class="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-xs font-bold text-emerald-400">نشط</span></li>
+          </ul>
+          <div class="mt-4 flex items-center justify-center gap-2 rounded-xl bg-emerald-500/15 py-3 text-sm font-bold text-emerald-400"><i data-lucide="message-circle"></i> تنبيه واتساب لمن قارب اشتراكه على الانتهاء</div>
+        </div>
+        <div class="slide">
+          <div class="mt-4 rounded-xl bg-zinc-950 p-4 text-sm">
+            <div class="flex justify-between border-b border-dashed border-zinc-700 pb-2 text-zinc-400"><span>فاتورة #1043</span><span>طاولة 4</span></div>
+            <ul class="space-y-2 py-3 text-zinc-300">
+              <li class="flex justify-between"><span>شاي × 2</span><span dir="ltr">6,000</span></li>
+              <li class="flex justify-between"><span>عصير × 1</span><span dir="ltr">8,000</span></li>
+              <li class="flex justify-between"><span>ساندويش × 2</span><span dir="ltr">30,000</span></li>
+            </ul>
+            <div class="flex justify-between border-t border-dashed border-zinc-700 pt-2 font-bold"><span>الإجمالي</span><span class="text-amber-400" dir="ltr">44,000 ل.س</span></div>
+          </div>
+          <div class="mt-4 grid grid-cols-2 gap-3 text-sm font-bold">
+            <div class="flex items-center justify-center gap-2 rounded-xl bg-amber-500 py-3 text-zinc-950"><i data-lucide="printer"></i> طباعة حرارية</div>
+            <div class="flex items-center justify-center gap-2 rounded-xl border border-emerald-500/40 py-3 text-emerald-400"><i data-lucide="lock"></i> الفاتورة لا تُحذف</div>
+          </div>
+          <p class="mt-4 rounded-lg bg-zinc-950 px-3 py-2.5 text-center text-sm text-zinc-400">إغلاق الصندوق اليومي بدقة</p>
+        </div>
+      </div>
+    </div></div><div class="h-3 rounded-b-2xl bg-gradient-to-b from-zinc-600 to-zinc-800" style="margin-inline:-5%"></div></div>
+  </div>
+</section>
+
+
+<!-- Trust strip -->
+<section class="border-y border-zinc-800 bg-zinc-900/40 px-5 py-8" aria-label="ضمانات النظام">
+  <ul class="mx-auto grid max-w-7xl gap-5 sm:grid-cols-2 lg:grid-cols-4">
+    <li class="flex items-center gap-3"><span class="ic grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-emerald-500/10 text-emerald-400"><i data-lucide="shield-check"></i></span><div><p class="font-bold">لا حذف للفواتير</p><p class="text-sm text-zinc-400">كل حركة مالية مسجّلة باسم المستخدم</p></div></li>
+    <li class="flex items-center gap-3"><span class="ic grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-amber-500/10 text-amber-400"><i data-lucide="wifi-off"></i></span><div><p class="font-bold">يعمل بدون إنترنت</p><p class="text-sm text-zinc-400">أو على شبكة داخلية أو سحابياً</p></div></li>
+    <li class="flex items-center gap-3"><span class="ic grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-amber-500/10 text-amber-400"><i data-lucide="hard-drive"></i></span><div><p class="font-bold">نسخ احتياطي آمن</p><p class="text-sm text-zinc-400">بياناتك محفوظة ومحمية</p></div></li>
+    <li class="flex items-center gap-3"><span class="ic grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-emerald-500/10 text-emerald-400"><i data-lucide="printer"></i></span><div><p class="font-bold">طباعة حرارية وPDF</p><p class="text-sm text-zinc-400">فواتير وتقارير جاهزة للأرشفة</p></div></li>
+  </ul>
+</section>
+
+
+<!-- Process -->
+<section class="px-5 py-14 sm:py-20">
+  <div class="mx-auto max-w-7xl">
+    <h2 class="text-3xl font-extrabold">كيف نعمل معك</h2>
+    <p class="mt-3 max-w-2xl text-zinc-400">أربع خطوات واضحة من أول رسالة حتى يعمل النظام في منشأتك.</p>
+    <ol id="timeline" class="relative mt-14 grid gap-10 lg:grid-cols-4"></ol>
+  </div>
+</section>
+
+
+<!-- Quick links -->
+<section class="px-5 py-10">
+  <div class="mx-auto grid max-w-7xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    <a href="#systems" class="card flex items-center gap-4 rounded-2xl border-r-4 border-r-amber-500 p-5"><span class="ic text-amber-400"><i data-lucide="layout-grid"></i></span><span><span class="block font-bold">أنظمتنا</span><span id="sysCountCard" class="text-sm text-zinc-400"></span></span></a>
+    <a href="#solutions" class="card flex items-center gap-4 rounded-2xl border-r-4 border-r-emerald-500 p-5"><span class="ic text-emerald-400"><i data-lucide="shield-check"></i></span><span><span class="block font-bold">الحلول والأمان</span><span class="text-sm text-zinc-400">أوفلاين، LAN، سحابي، وضوابط مالية</span></span></a>
+    <a href="#founder" class="card flex items-center gap-4 rounded-2xl border-r-4 border-r-amber-500 p-5"><span class="ic text-amber-400"><i data-lucide="user-round"></i></span><span><span class="block font-bold">من نحن</span><span class="text-sm text-zinc-400">من يقف خلف النظام</span></span></a>
+    <a href="#contact" class="card flex items-center gap-4 rounded-2xl border-r-4 border-r-emerald-500 p-5"><span class="ic text-emerald-400"><i data-lucide="message-circle"></i></span><span><span class="block font-bold">تواصل معنا</span><span class="text-sm text-zinc-400">اطلب عرضاً أو نسخة تجريبية</span></span></a>
+  </div>
+</section>
+
+</div>
+<div data-page="systems" hidden style="padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem)">
+<!-- Systems -->
+<section id="systems" class="px-5 py-14 sm:py-20">
+  <div class="mx-auto max-w-7xl">
+    <h2 class="text-3xl font-extrabold">أنظمتنا المحاسبية والإدارية</h2>
+    <p id="sysCount" class="mt-3 max-w-2xl text-zinc-400"></p>
+    <div class="relative mt-6 max-w-xl"><input id="sysQ" type="search" class="field !pe-12" placeholder="ابحث عن نظام… (مطعم، نادي، صيدلية)" aria-label="بحث في الأنظمة"><span class="pointer-events-none absolute end-4 top-1/2 -translate-y-1/2 text-zinc-500"><i data-lucide="search"></i></span></div>
+    <div id="systemsGrid" class="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4"></div>
+    <p id="sysEmpty" hidden class="mt-10 rounded-2xl border border-dashed border-zinc-700 p-10 text-center text-zinc-400">لا توجد أنظمة مطابقة لبحثك. جرّب كلمة أخرى أو <a data-wa="مرحباً، أبحث عن نظام غير موجود في القائمة." class="text-amber-400 underline">اسألنا عبر واتساب</a>.</p>
+    <div id="soonWrap" hidden>
+      <h3 class="mt-20 text-2xl font-extrabold">قريباً: أنظمة قيد التطوير</h3>
+      <p class="mt-2 text-zinc-400">سجّل اهتمامك لتكون من أوائل من يحصل عليها.</p>
+      <div id="soonGrid" class="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3"></div>
+      <div id="moreWrap" class="mt-8 text-center" hidden><button id="moreBtn" class="btn ghost"></button></div>
+    </div>
+  </div>
+</section>
+
+
+</div>
+<div data-page="project" hidden style="padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem)"><section class="px-5 py-8 sm:py-12"><div id="projectView" class="mx-auto max-w-7xl"></div></section></div>
+<div data-page="solutions" hidden style="padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem)">
+<!-- Infra -->
+<section id="infra" class="border-y border-zinc-800 bg-zinc-900/40 px-5 py-14 sm:py-20">
+  <div class="mx-auto max-w-7xl">
+    <h2 class="text-3xl font-extrabold">البنية التحتية وخيارات التشغيل</h2>
+    <p class="mt-3 max-w-2xl text-zinc-400">اختر طريقة التشغيل التي تناسب منشأتك وميزانيتك.</p>
+    <div id="infraGrid" class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4"></div>
+  </div>
+</section>
+
+
+<!-- Security -->
+<section id="security" class="px-5 py-14 sm:py-20">
+  <div class="mx-auto max-w-7xl">
+    <h2 class="text-3xl font-extrabold">الأمان والضوابط المالية</h2>
+    <p class="mt-3 max-w-2xl leading-8 text-zinc-400">المحاسب الذي تثق به لا يكفي وحده. النظام نفسه مبني ليمنع الخطأ والتلاعب قبل أن يصل إلى صندوقك.</p>
+    <div id="secTabs" class="mt-12"></div>
+    <div class="mt-10 rounded-2xl border border-amber-500/30 bg-amber-500/5 p-5 sm:p-6 md:p-8">
+      <h3 class="flex items-center gap-2 text-xl font-bold text-amber-400"><i data-lucide="handshake"></i> التزامنا معك</h3>
+      <ul class="mt-5 grid gap-4 text-zinc-300 md:grid-cols-3">
+        <li class="flex items-start gap-2"><span class="mt-1 text-emerald-400"><i data-lucide="check"></i></span><span>تتعامل مع المطوّر نفسه مباشرة، بدون وسطاء ولا مراكز اتصال.</span></li>
+        <li class="flex items-start gap-2"><span class="mt-1 text-emerald-400"><i data-lucide="check"></i></span><span>تجرّب النظام وتراه يعمل قبل أن تقرر، لا شراء على الغيب.</span></li>
+        <li class="flex items-start gap-2"><span class="mt-1 text-emerald-400"><i data-lucide="check"></i></span><span>نشرح لك الاستخدام عند التسليم، ونبقى متاحين على واتساب بعده.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+</div>
+<div data-page="founder" hidden style="padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem)">
+<!-- Founder -->
+<section id="founder" class="px-5 py-14 sm:py-20">
+  <div class="mx-auto grid max-w-7xl gap-8 lg:grid-cols-2">
+    <div class="card rounded-2xl border-r-4 border-r-amber-500 p-5 sm:p-8">
+      <div class="flex items-center gap-4">
+        <span class="grid h-20 w-20 place-items-center rounded-2xl bg-gradient-to-br from-amber-400 to-amber-600 text-2xl font-extrabold text-zinc-950">م.ق</span>
+        <div><h2 class="text-2xl font-extrabold">محمد قصي فلاح</h2><p class="text-sm text-amber-400" dir="ltr">Mohamed Qusay Fallah</p>
+          <p class="mt-1 flex items-center gap-1 text-sm text-zinc-400"><i data-lucide="map-pin"></i> دمشق، سوريا (Damascus, Syria)</p></div>
+      </div>
+      <p class="mt-6 leading-8 text-zinc-300">مهندس ومطور أنظمة محاسبية وإدارية متكاملة (Full-Stack ERP Developer)، يجمع بين الدراسة الأكاديمية في تقانة المعلومات بالجامعة الافتراضية السورية (SVU) وعلوم الاقتصاد في جامعة دمشق؛ مما يمنحه رؤية هندسية تجمع بين البرمجة المتقدمة والفهم المالي والمحاسبي العميق لحماية أرباح الشركات والمشاريع التجارية ومنع الهدر المالي.</p>
+    </div>
+    <div class="space-y-6">
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div class="card rounded-2xl p-5"><span class="ic text-amber-400"><i data-lucide="code-2"></i></span><h3 class="mt-3 font-bold">تقانة المعلومات</h3><p class="text-sm text-zinc-400">الجامعة الافتراضية السورية (SVU)</p></div>
+        <div class="card rounded-2xl p-5"><span class="ic text-amber-400"><i data-lucide="landmark"></i></span><h3 class="mt-3 font-bold">الاقتصاد</h3><p class="text-sm text-zinc-400">جامعة دمشق</p></div>
+      </div>
+      <ul id="skills" class="flex flex-wrap gap-2" dir="ltr"></ul>
+      <div id="socials" class="grid gap-3"></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Tech stack -->
+<section class="border-y border-zinc-800 bg-zinc-900/40 px-5 py-14 sm:py-20">
+  <div class="mx-auto max-w-7xl">
+    <h2 class="text-3xl font-extrabold">تقنيات نبني بها أنظمتك</h2>
+    <p class="mt-3 max-w-2xl text-zinc-400">أدوات حديثة ومعروفة عالمياً، تعني نظاماً مستقراً وقابلاً للتطوير.</p>
+    <ul id="stack" class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" dir="ltr"></ul>
+  </div>
+</section>
+
+
+<section class="px-5 py-14 sm:py-20"><div class="mx-auto max-w-7xl"><h2 class="text-3xl font-extrabold">ماذا نقدّم بعد البيع</h2><p class="mt-3 max-w-2xl text-zinc-400">الشراء ليس نهاية العلاقة: تحديثات ومزايا حسب الطلب ودعم مستمر.</p><div id="afterWrap" class="mt-10"></div></div></section>
+</div>
+<div data-page="contact" hidden style="padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem)">
+<!-- Contact -->
+<section id="contact" class="px-5 py-6 md:py-10">
+  <div class="card mx-auto max-w-5xl rounded-3xl p-5 sm:p-8 md:p-12">
+    <h2 class="text-3xl font-extrabold">احصل على عرض لمنشأتك</h2>
+    <p class="mt-3 text-zinc-400">اختر النظام وطريقة التشغيل، وسنفتح لك محادثة واتساب برسالة جاهزة.</p>
+    <div class="mt-8 grid gap-4 md:grid-cols-2">
+      <label class="block text-sm text-zinc-300">الاسم<input id="fName" class="field mt-1" placeholder="اسمك"></label>
+      <label class="block text-sm text-zinc-300">النظام المطلوب
+        <select id="fSys" class="field mt-1"><option>نادي رياضي</option><option>مطعم / كافيه</option><option>معهد</option><option>ملعب</option><option>مستودعات / كاشير</option><option>صيدلية</option><option>عيادة / مركز طبي</option><option>مغسلة سيارات / ورشة</option><option>عقارات وإيجارات</option><option>مدرسة</option></select></label>
+      <label class="block text-sm text-zinc-300">طريقة التشغيل
+        <select id="fMode" class="field mt-1"><option>أوفلاين (سطح مكتب)</option><option>شبكة داخلية LAN</option><option>سيرفر سحابي</option></select></label>
+      <label class="block text-sm text-zinc-300">ملاحظات<input id="fNote" class="field mt-1" placeholder="اختياري"></label>
+    </div>
+    <a id="sendWa" target="_blank" rel="noreferrer" class="btn wa mt-6 w-full md:w-auto"><i data-lucide="send"></i> أرسل الطلب عبر واتساب</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="px-5 py-6 md:py-10">
+  <div class="mx-auto max-w-4xl">
+    <h2 class="text-3xl font-extrabold">أسئلة شائعة</h2>
+    <div class="mt-8 space-y-3">
+      <details class="group card rounded-2xl p-5"><summary class="flex cursor-pointer list-none items-center justify-between gap-3 font-bold">هل يعمل النظام بدون إنترنت؟<i data-lucide="chevron-down" class="transition group-open:rotate-180"></i></summary><p class="mt-3 leading-8 text-zinc-400">نعم. نسخة سطح المكتب تعمل بالكامل بدون اتصال، وتستطيع لاحقاً ربط عدة أجهزة عبر الشبكة الداخلية أو الانتقال إلى سيرفر سحابي.</p></details>
+      <details class="group card rounded-2xl p-5"><summary class="flex cursor-pointer list-none items-center justify-between gap-3 font-bold">هل يمكن للموظف حذف فاتورة أو التلاعب بالأرقام؟<i data-lucide="chevron-down" class="transition group-open:rotate-180"></i></summary><p class="mt-3 leading-8 text-zinc-400">لا. الفواتير لا تُحذف، وتوجد صلاحيات منفصلة للمدير والمحاسب، وكل حركة تُسجَّل باسم من نفّذها.</p></details>
+      <details class="group card rounded-2xl p-5"><summary class="flex cursor-pointer list-none items-center justify-between gap-3 font-bold">هل أستطيع ربط أكثر من جهاز؟<i data-lucide="chevron-down" class="transition group-open:rotate-180"></i></summary><p class="mt-3 leading-8 text-zinc-400">نعم، عبر شبكة داخلية LAN بين الكاشير والإدارة والمطبخ وغيرها، دون أي تكلفة إنترنت.</p></details>
+      <details class="group card rounded-2xl p-5"><summary class="flex cursor-pointer list-none items-center justify-between gap-3 font-bold">ماذا عن بياناتي والنسخ الاحتياطي؟<i data-lucide="chevron-down" class="transition group-open:rotate-180"></i></summary><p class="mt-3 leading-8 text-zinc-400">النظام يدعم النسخ الاحتياطي لبياناتك، وفي النسخة السحابية تتابع فروعك من أي مكان.</p></details>
+      <details class="group card rounded-2xl p-5"><summary class="flex cursor-pointer list-none items-center justify-between gap-3 font-bold">كم السعر؟<i data-lucide="chevron-down" class="transition group-open:rotate-180"></i></summary><p class="mt-3 leading-8 text-zinc-400">يختلف حسب النظام وطريقة التشغيل (سطح مكتب، شبكة داخلية، سحابي). أرسل لنا طلبك عبر واتساب وسنرسل لك عرضاً مناسباً.</p></details>
+    </div>
+  </div>
+</section>
+
+
+</div>
+</main>
+
+<a data-wa="مرحباً، أرغب بالاستفسار عن أنظمتكم." id="fab" aria-label="تواصل عبر واتساب" class="fixed left-4 z-40 grid h-12 w-12 place-items-center rounded-full bg-emerald-500 text-zinc-950 shadow-lg shadow-emerald-500/30 ring-1 ring-emerald-300/40 transition hover:bg-emerald-400 lg:h-14 lg:w-14" style="bottom:calc(env(safe-area-inset-bottom,0px) + 6rem)"><span class="ic"><i data-lucide="message-circle"></i></span></a>
+
+<nav id="tabbar" aria-label="التنقل" class="fixed inset-x-0 bottom-0 z-50 border-t border-zinc-800 bg-zinc-950/90 backdrop-blur-md lg:hidden" style="padding-bottom:env(safe-area-inset-bottom,0px)"><ul class="grid grid-cols-5"><li><a href="#home" data-tab="home" class="flex flex-col items-center gap-0.5 py-2 text-[11px] font-semibold text-zinc-400"><i data-lucide="home"></i>الرئيسية</a></li><li><a href="#systems" data-tab="systems" class="flex flex-col items-center gap-0.5 py-2 text-[11px] font-semibold text-zinc-400"><i data-lucide="layout-grid"></i>الأنظمة</a></li><li><a href="#solutions" data-tab="solutions" class="flex flex-col items-center gap-0.5 py-2 text-[11px] font-semibold text-zinc-400"><i data-lucide="shield-check"></i>الأمان</a></li><li><a href="#founder" data-tab="founder" class="flex flex-col items-center gap-0.5 py-2 text-[11px] font-semibold text-zinc-400"><i data-lucide="user-round"></i>من نحن</a></li><li><a href="#contact" data-tab="contact" class="flex flex-col items-center gap-0.5 py-2 text-[11px] font-semibold text-zinc-400"><i data-lucide="message-circle"></i>تواصل</a></li></ul></nav>
+
+<footer class="border-t border-zinc-800 px-5 pt-10 pb-28 lg:pb-10">
+  <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 md:flex-row">
+    <p class="text-sm text-zinc-500">© <span id="yr"></span> <span dir="ltr">FALAH Technologies</span>. جميع الحقوق محفوظة. <span dir="ltr" class="text-amber-500/80">Build Smarter. Grow Faster.</span></p>
+    <div id="footLinks" class="flex gap-3"></div>
+  </div>
+</footer>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+
+  // رسم الأعمدة
+  $("bars").innerHTML = [45,60,38,72,55,88,100].map((h,i) =>
+    `<div class="bar flex-1 rounded-t-md ${i===6?"bg-amber-500":"bg-amber-500/30"}" style="height:${h}%;animation-delay:${i*70}ms"></div>`).join("");
+
+  // الأنظمة
+  let bigOne = null;
+  const card = (s) => {
+    const soon = s.status === "soon", big = s === bigOne, detail = `#project/${s.id}`;
+    const demo = s.demoUrl ? `href="${s.demoUrl}" target="_blank" rel="noreferrer"` : `data-wa="مرحباً، أرغب بمعاينة وتجربة: ${s.title}"`;
+    return `<article class="card flex flex-col rounded-2xl border-r-4 border-r-amber-500 p-5 sm:p-8 ${big?"md:col-span-2 lg:col-span-4 md:p-10":""}">
+      ${s.images[0] ? `<a href="${detail}" class="mb-4 block overflow-hidden rounded-xl border border-zinc-800"><img src="${s.images[0]}" alt="${s.title}" loading="lazy" class="${big?"aspect-[21/9]":"aspect-[16/10]"} w-full object-cover transition duration-500 hover:scale-105"></a>` : ""}
+      <div class="flex items-start justify-between gap-3">
+        <span class="ic grid h-12 w-12 place-items-center rounded-xl bg-amber-500/10 text-amber-400"><i data-lucide="${s.icon}"></i></span>
+        ${soon ? `<span class="rounded-full bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-400">قريباً</span>` : `<span class="flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-400"><i class="h-1.5 w-1.5 rounded-full bg-emerald-400"></i> جاهز</span>`}
+      </div>
+      <h3 class="mt-4 text-xl font-bold leading-snug"><a href="${detail}" class="hover:text-amber-400">${s.title}</a></h3>
+      <p class="text-xs text-amber-400/80" dir="ltr">${s.en}</p>
+      <p class="mt-3 leading-7 text-zinc-400">${s.desc}</p>
+      ${s.price ? `<p class="mt-3 text-sm font-bold text-amber-400">${s.price}</p>` : ""}
+      <ul class="mt-4 flex-1 text-sm text-zinc-300 ${big?"grid gap-3 sm:grid-cols-2 lg:grid-cols-3 text-base":"space-y-2"}">
+        ${(big ? s.features : s.features.slice(0,4)).map(f => `<li class="flex items-start gap-2"><span class="mt-0.5 text-emerald-400"><i data-lucide="check"></i></span>${f}</li>`).join("")}
+      </ul>
+      <div class="mt-6 flex flex-col gap-2 sm:flex-row">
+        ${soon ? "" : `<a ${demo} class="btn gold w-full !px-3 !py-3.5 text-sm sm:w-auto sm:flex-1">🚀 معاينة وتجربة النظام</a>`}
+        <a href="${detail}" class="btn ${soon ? "gold sm:flex-1" : "ghost"} w-full !py-3.5 text-sm sm:w-auto">التفاصيل والصور</a>
+      </div></article>`;
+  };
+  // ===== عرض الأنظمة (افتراضي أو من Google Sheet) =====
+  const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const safeUrl = u => /^https?:\/\//i.test(String(u || "").trim()) ? esc(String(u).trim()) : "";
+  const pick = (r, k) => { k = k.toLowerCase(); for (const x in r) if (x.trim().toLowerCase() === k) return r[x]; };
+  const safeImg = u => /^(https?:\/\/|\.?\/?images\/)/i.test(String(u || "").trim()) ? esc(String(u).trim()) : "";
+  const listOf = v => { const t = Array.isArray(v) ? "" : String(v ?? ""); return (Array.isArray(v) ? v : t.split(/[|\n]/.test(t) ? /[|\n]/ : /[,،]/)).map(x => String(x).trim()).filter(Boolean); };
+  const slug = t => String(t || "").trim().toLowerCase().replace(/[^a-z0-9\u0600-\u06ff]+/g, "-").replace(/^-+|-+$/g, "");
+  const norm = (r, i = 0) => ({
+    id: slug(pick(r, "id") || pick(r, "en")) || "s" + i,
+    title: esc(pick(r, "title")), en: esc(pick(r, "en")), desc: esc(pick(r, "desc") ?? pick(r, "description")),
+    about: esc(pick(r, "about") ?? pick(r, "details") ?? ""), category: esc(pick(r, "category")), price: esc(pick(r, "price")),
+    icon: /^[a-z0-9-]+$/.test(pick(r, "icon") || "") ? pick(r, "icon") : "layout-grid",
+    status: String(pick(r, "status") || "ready").trim().toLowerCase() === "soon" ? "soon" : "ready",
+    demoUrl: safeUrl(pick(r, "demoUrl")),
+    features: listOf(pick(r, "features")).map(esc), services: listOf(pick(r, "services")).map(esc),
+    images: listOf(pick(r, "images")).map(safeImg).filter(Boolean),
+    show: !/^(no|false|0|لا|hide)$/i.test(String(pick(r, "show") ?? "yes").trim()),
+    order: Number(pick(r, "order")) || 999,
+  });
+  const cntReady = n => n === 1 ? "نظام واحد جاهز" : n === 2 ? "نظامان جاهزان" : n <= 10 ? `${n} أنظمة جاهزة` : `${n} نظاماً جاهزاً`;
+  const cntSoon = n => n === 1 ? "نظام واحد قيد التطوير" : n === 2 ? "نظامان قيد التطوير" : n <= 10 ? `${n} أنظمة قيد التطوير` : `${n} نظاماً قيد التطوير`;
+  const SOON_PREVIEW = 3; // عدد الأنظمة القادمة المعروضة قبل زر "عرض الكل"
+  let curList = SYSTEMS.map(norm), expanded = false;
+  function renderSystems() {
+    const q = ($("sysQ").value || "").trim().toLowerCase();
+    const all = curList.filter(s => s.show);
+    const vis = q ? all.filter(s => [s.title, s.en, s.desc, s.category, s.features.join(" ")].join(" ").toLowerCase().includes(q)) : all;
+    const ready = vis.filter(s => s.status !== "soon"), soon = vis.filter(s => s.status === "soon");
+    const nReady = all.filter(s => s.status !== "soon").length, nSoon = all.length - nReady;
+    bigOne = (!q && ready[0]) || null;
+    const parts = [];
+    if (nReady) parts.push(cntReady(nReady));
+    if (nSoon) parts.push(cntSoon(nSoon));
+    const line = parts.length ? parts.join(" و") : "لا توجد أنظمة معروضة حالياً.";
+    $("sysCount").textContent = line; $("sysCountCard").textContent = line;
+    $("systemsGrid").innerHTML = ready.map(card).join("");
+    $("sysEmpty").hidden = vis.length > 0 || !all.length;
+    const showAll = expanded || !!q;
+    $("soonWrap").hidden = !soon.length;
+    $("soonGrid").innerHTML = (showAll ? soon : soon.slice(0, SOON_PREVIEW)).map(card).join("");
+    $("moreWrap").hidden = !!q || soon.length <= SOON_PREVIEW;
+    $("moreBtn").textContent = expanded ? "عرض أقل" : `عرض كل الأنظمة القادمة (+${Math.max(0, soon.length - SOON_PREVIEW)})`;
+    document.querySelectorAll("#systemsGrid [data-wa], #soonGrid [data-wa], #sysEmpty [data-wa]").forEach(a => { a.href = wa(a.dataset.wa); a.target = "_blank"; a.rel = "noreferrer"; });
+    lucide.createIcons();
+  }
+  $("moreBtn").addEventListener("click", () => { expanded = !expanded; renderSystems(); });
+  $("sysQ").addEventListener("input", renderSystems);
+  renderSystems();
+  function parseCSV(t){const r=[];let row=[],c="",q=false;
+    for(let i=0;i<t.length;i++){const ch=t[i];
+      if(q){if(ch==='"'){if(t[i+1]==='"'){c+='"';i++}else q=false}else c+=ch}
+      else if(ch==='"')q=true;else if(ch===","){row.push(c);c=""}
+      else if(ch==="\n"||ch==="\r"){if(ch==="\r"&&t[i+1]==="\n")i++;row.push(c);c="";r.push(row);row=[]}else c+=ch}
+    if(c||row.length){row.push(c);r.push(row)}return r}
+  async function loadSheet(){
+    if(!GOOGLE_SHEET_URL) return;
+    try{
+      const res = await fetch(GOOGLE_SHEET_URL); if(!res.ok) throw 0;
+      let rows;
+      if(/output=csv|format=csv|\.csv(\?|$)/i.test(GOOGLE_SHEET_URL)){
+        const t = parseCSV(await res.text()), head = (t[0] || []).map(x => x.trim());
+        rows = t.slice(1).map(r => Object.fromEntries(head.map((k,i) => [k, (r[i] || "").trim()])));
+      } else rows = await res.json();
+      const list = (Array.isArray(rows) ? rows : []).filter(r => r && pick(r,"title")).map(norm).sort((a,b) => a.order - b.order);
+      if(list.length){ curList = list; renderSystems(); route(); }
+    }catch(e){}
+  }
+
+  // البنية التحتية
+  $("infraGrid").innerHTML = INFRA.map(([i,t,e,d]) =>
+    `<div class="card flex flex-col rounded-2xl p-5 sm:p-6"><span class="ic text-amber-400"><i data-lucide="${i}"></i></span><h3 class="mt-4 font-bold">${t}</h3><p class="text-xs text-amber-400/80" dir="ltr">${e}</p><p class="mt-3 flex-1 text-sm leading-7 text-zinc-400">${d}</p><a data-wa="مرحباً، أرغب بالاستفسار عن: ${t}" class="btn ghost mt-5 w-full !py-3.5 text-sm">اسأل عن هذا الخيار</a></div>`).join("");
+
+  $("skills").innerHTML = ["Python","Django","React","Tailwind CSS","PyWebView"].map(t =>
+    `<li class="rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-1.5 text-sm text-zinc-200">${t}</li>`).join("");
+
+  // الروابط الرسمية
+  const SOC = [["message-circle","WhatsApp",wa("مرحباً محمد، أود التواصل معك."),"wa","+963 988 003 929"],["facebook","Facebook",LINKS.facebook,"","صفحة FALAH"],["linkedin","LinkedIn",LINKS.linkedin,"","mohammedqusaiflah"],["github","GitHub",LINKS.github,"","MohammedQusai"],["briefcase","Maven Showcase",LINKS.maven,"","معرض الأعمال"]];
+  $("socials").innerHTML = SOC.map(([i,n,h,c,sub]) => `<a href="${h}" target="_blank" rel="noreferrer" class="card group flex items-center gap-4 rounded-2xl border-r-4 ${c ? "border-r-emerald-500" : "border-r-amber-500"} p-4"><span class="ic grid h-12 w-12 shrink-0 place-items-center rounded-xl ${c ? "bg-emerald-500/10 text-emerald-400" : "bg-amber-500/10 text-amber-400"}"><i data-lucide="${i}"></i></span><span class="flex-1"><span class="block font-bold">${n}</span><span class="block text-xs text-zinc-400" dir="ltr">${sub}</span></span><span class="text-zinc-600 transition group-hover:text-amber-400"><i data-lucide="arrow-up-left"></i></span></a>`).join("");
+  $("footLinks").innerHTML = SOC.map(([i,n,h]) => `<a href="${h}" target="_blank" rel="noreferrer" aria-label="${n}" class="grid h-10 w-10 place-items-center rounded-lg border border-zinc-800 text-zinc-400 hover:border-amber-500/50 hover:text-amber-400"><i data-lucide="${i}"></i></a>`).join("");
+
+  document.querySelectorAll("[data-wa]").forEach(a => { a.href = wa(a.dataset.wa); a.target = "_blank"; a.rel = "noreferrer"; });
+  $("yr").textContent = new Date().getFullYear();
+
+  // نموذج واتساب
+  const upd = () => { $("sendWa").href = wa(`مرحباً، أنا ${$("fName").value || "—"}\nالنظام المطلوب: ${$("fSys").value}\nطريقة التشغيل: ${$("fMode").value}\n${$("fNote").value}`); };
+  ["fName","fSys","fMode","fNote"].forEach(id => $(id).addEventListener("input", upd)); upd();
+
+
+
+  // ===== تبويبات الأمان =====
+  const SEC = [
+    {label:"حماية البيانات", icon:"shield-check", title:"بياناتك داخل منشأتك وتحت سيطرتك",
+     pts:["في نسخة سطح المكتب الأوفلاين تبقى بياناتك على جهازك، ولا تعتمد على اتصال أو خدمة خارجية.","نسخة احتياطية آمنة تحميك من تعطل الجهاز أو فقدان الملفات."]},
+    {label:"منع التلاعب", icon:"file-lock-2", title:"لا فاتورة تختفي ولا رقم يتغير بصمت",
+     pts:["لا حذف للفواتير: أي تعديل يتم بحركة تصحيح ظاهرة، فيبقى الأصل أمام صاحب العمل.","كل حركة مالية مسجّلة باسم من نفّذها، فتتحول المساءلة من تخمين إلى سجل واضح.","الديون والأقساط تُحسب آلياً، فلا مكان للخطأ اليدوي أو النسيان."]},
+    {label:"الصلاحيات", icon:"users", title:"لكل شخص ما يحتاجه فقط",
+     pts:["مدير عام ومحاسب، ولكل دور شاشاته وصلاحياته.","الموظف لا يرى ولا يغيّر ما ليس من عمله.","صاحب العمل يتابع التقارير وأداء الموظفين دون أن يشارك أحداً صلاحياته."]},
+  ];
+  let secCur = 0;
+  function drawSec(){
+    const t = SEC[secCur];
+    $("secTabs").innerHTML = `<div role="tablist" class="flex flex-wrap gap-2">${SEC.map((x,i)=>`<button role="tab" aria-selected="${i===secCur}" data-i="${i}" class="btn !py-2 text-sm ${i===secCur?"gold":"ghost"}"><i data-lucide="${x.icon}"></i> ${x.label}</button>`).join("")}</div>
+    <div role="tabpanel" class="card mt-6 grid overflow-hidden rounded-2xl border-r-4 border-r-emerald-500 md:grid-cols-5">
+      <div class="xl grid place-items-center bg-gradient-to-br from-emerald-500/15 to-transparent p-6 sm:p-10 md:col-span-2"><span class="grid h-32 w-32 place-items-center rounded-3xl border border-emerald-500/30 bg-zinc-950 text-emerald-400 shadow-2xl shadow-emerald-500/10"><i data-lucide="${t.icon}"></i></span></div>
+      <div class="p-5 sm:p-8 md:col-span-3 md:p-10"><h3 class="text-2xl font-bold">${t.title}</h3>
+        <ul class="mt-5 space-y-4 text-zinc-300">${t.pts.map(p=>`<li class="flex items-start gap-3 leading-8"><span class="mt-1.5 text-emerald-400"><i data-lucide="check"></i></span>${p}</li>`).join("")}</ul></div>
+    </div>`;
+    lucide.createIcons();
+  }
+  $("secTabs").addEventListener("click", e => { const b = e.target.closest("[data-i]"); if(b){ secCur = +b.dataset.i; drawSec(); } });
+  drawSec();
+
+  // ===== الخط الزمني =====
+  const STEPS = [["استشارة وتحليل","نفهم طريقة عملك ودورتك المحاسبية وأين يضيع المال."],["تخصيص النظام","نضبط الصلاحيات والتقارير وطريقة التشغيل على منشأتك."],["تجربة وتسليم","تجرّب النظام بنفسك ثم نسلّمك النسخة النهائية مع شرح الاستخدام."],["متابعة ودعم","نبقى على تواصل عبر واتساب لأي استفسار أو تطوير."]];
+  $("timeline").innerHTML = `<div class="absolute right-[18px] left-[18px] top-[18px] hidden h-0.5 bg-gradient-to-l from-amber-500 to-amber-500/10 lg:block"></div>` +
+    STEPS.map(([t,d],i)=>`<li class="relative border-r-2 border-amber-500/40 pr-10 lg:border-r-0 lg:pr-0 lg:pt-14"><span class="absolute -right-[19px] top-0 grid h-9 w-9 place-items-center rounded-full bg-amber-500 font-extrabold text-zinc-950 ring-8 ring-zinc-950 lg:right-0">${i+1}</span><h3 class="font-bold">${t}</h3><p class="mt-2 text-sm leading-7 text-zinc-400">${d}</p></li>`).join("");
+
+  // ===== التقنيات =====
+  $("stack").innerHTML = [["Python","لغة البرمجة"],["Django","إطار الخلفية"],["Django REST Framework","واجهات API"],["React","واجهة المستخدم"],["Tailwind CSS","التصميم"],["PostgreSQL","قاعدة بيانات (سحابي)"],["SQLite","قاعدة بيانات (أوفلاين)"],["PyWebView","تطبيقات سطح المكتب"]]
+    .map(([n,r])=>`<li class="card rounded-2xl border-t-2 border-t-amber-500 p-5"><p class="text-lg font-bold">${n}</p><p class="mt-1 text-sm text-zinc-400" dir="rtl">${r}</p></li>`).join("");
+
+  // ===== ظهور ناعم عند التمرير =====
+  if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.12});
+    document.querySelectorAll("main section:not(#home) h2, main section:not(#home) .card, #timeline li").forEach(el => { el.classList.add("rv"); io.observe(el); });
+  }
+
+  // ===== معاينة اللوحة: تتبدل كل 10 ثوانٍ أو يدوياً (نقاط / سحب) =====
+  (() => {
+    const slides = [...document.querySelectorAll("#mockSlides .slide")];
+    const titles = ["لوحة التحكم", "الاشتراكات", "الكاشير والفواتير"];
+    const DELAY = 10000, reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const box = $("mockBox"), dots = $("mockDots"), prog = $("mockProg");
+    let cur = 0, timer = null, paused = false;
+    dots.innerHTML = titles.map((t, i) => `<button type="button" role="tab" data-d="${i}" aria-label="${t}" class="grid h-8 w-6 place-items-center"><span></span></button>`).join("");
+    function restart() {
+      clearTimeout(timer); prog.classList.remove("run");
+      if (reduce || paused) return;
+      void prog.offsetWidth; prog.classList.add("run");
+      timer = setTimeout(() => show(cur + 1), DELAY);
+    }
+    function show(i) {
+      cur = (i + slides.length) % slides.length;
+      slides.forEach((el, k) => { el.classList.toggle("on", k === cur); el.setAttribute("aria-hidden", String(k !== cur)); });
+      dots.querySelectorAll("button").forEach((b, k) => {
+        b.setAttribute("aria-selected", String(k === cur));
+        b.firstChild.className = "block h-2.5 rounded-full transition-all " + (k === cur ? "w-5 bg-amber-500" : "w-2.5 bg-zinc-600");
+      });
+      $("mockTitle").textContent = titles[cur];
+      restart();
+    }
+    const pause = () => { paused = true; clearTimeout(timer); prog.classList.remove("run"); };
+    const resume = () => { paused = false; restart(); };
+    dots.addEventListener("click", e => { const b = e.target.closest("[data-d]"); if (b) show(+b.dataset.d); });
+    box.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") pause(); });
+    box.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") resume(); });
+    let x0 = null;
+    box.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+    box.addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1)); });
+    document.addEventListener("visibilitychange", () => document.hidden ? pause() : resume());
+    show(0);
+  })();
+
+  // ===== بعد البيع =====
+  const AFTER = [["refresh-cw","تحديثات مستمرة","نطوّر النظام ونعالج الملاحظات بعد التسليم."],["sliders-horizontal","مزايا حسب الطلب","نضيف ما يحتاجه عملك فعلاً بعد الاتفاق."],["headset","دعم فني مستمر","نتابع معك عبر واتساب بعد التشغيل."],["graduation-cap","تدريب وتثبيت","نثبّت النظام ونشرح لفريقك طريقة العمل."]];
+  const afterHTML = `<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">${AFTER.map(([i,t,d]) => `<div class="card rounded-2xl border-t-2 border-t-amber-500 p-5"><span class="ic text-amber-400"><i data-lucide="${i}"></i></span><h3 class="mt-3 font-bold">${t}</h3><p class="mt-1 text-sm leading-7 text-zinc-400">${d}</p></div>`).join("")}</div>`;
+  $("afterWrap").innerHTML = afterHTML;
+
+  // ===== صفحة المشروع =====
+  const decode = t => { const d = document.createElement("textarea"); d.innerHTML = t; return d.value; };
+  function orderFor(title){
+    const sel = $("fSys"), v = decode(title);
+    if (![...sel.options].some(o => o.value === v)) sel.add(new Option(v, v));
+    sel.value = v; upd(); location.hash = "#contact";
+  }
+  function renderProject(id){
+    const s = curList.find(x => x.id === id && x.show), box = $("projectView");
+    if (!s) { box.innerHTML = `<div class="py-20 text-center"><h2 class="text-2xl font-extrabold">هذا النظام غير موجود</h2><a href="#systems" class="btn gold mt-6">العودة للأنظمة</a></div>`; return null; }
+    const soon = s.status === "soon", imgs = s.images;
+    const svc = s.services.length ? s.services : ["تثبيت وتشغيل النظام","تدريب فريقك على الاستخدام","دعم فني عبر واتساب","تحديثات ومزايا حسب الطلب"];
+    const others = curList.filter(x => x.show && x.id !== s.id).slice(0, 3);
+    const gallery = imgs.length ? `<div id="gMain" class="relative"><a id="gLink" target="_blank" rel="noreferrer" class="block overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900"><img id="gImg" alt="${s.title}" class="aspect-[16/10] w-full object-contain"></a>
+        ${imgs.length > 1 ? `<button id="gPrev" type="button" aria-label="السابق" class="absolute right-3 top-1/2 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-full bg-zinc-950/80 text-white backdrop-blur"><i data-lucide="chevron-right"></i></button><button id="gNext" type="button" aria-label="التالي" class="absolute left-3 top-1/2 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-full bg-zinc-950/80 text-white backdrop-blur"><i data-lucide="chevron-left"></i></button><span id="gCnt" class="absolute bottom-3 left-3 rounded-md bg-zinc-950/80 px-2 py-0.5 text-xs"></span>` : ""}</div>
+        ${imgs.length > 1 ? `<div class="mt-3 flex gap-2 overflow-x-auto pb-2">${imgs.map((u,k) => `<button type="button" data-th="${k}" aria-label="صورة ${k+1}" class="h-16 w-24 shrink-0 overflow-hidden rounded-lg border-2 border-zinc-800"><img src="${u}" alt="" loading="lazy" class="h-full w-full object-cover"></button>`).join("")}</div>` : ""}`
+      : `<div class="grid aspect-[16/10] place-items-center rounded-2xl border border-dashed border-zinc-700 bg-zinc-900/60 text-center text-zinc-500"><div><span class="xl text-amber-400/70"><i data-lucide="${s.icon}"></i></span><p class="mt-3 text-sm">لقطات الشاشة قريباً</p></div></div>`;
+    box.innerHTML = `<nav class="text-sm text-zinc-400"><a href="#systems" class="hover:text-amber-400">الأنظمة</a> / <span class="text-zinc-200">${s.title}</span></nav>
+      <div class="mt-5"><div class="flex flex-wrap items-center gap-2">${s.category ? `<span class="rounded-full border border-amber-500/30 bg-amber-500/10 px-3 py-1 text-xs text-amber-300">${s.category}</span>` : ""}${soon ? `<span class="rounded-full bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-400">قريباً</span>` : `<span class="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-400">جاهز</span>`}</div>
+        <h1 class="mt-3 text-2xl font-extrabold leading-snug sm:text-4xl">${s.title}</h1><p class="mt-1 text-sm text-amber-400/80" dir="ltr">${s.en}</p></div>
+      <div class="mt-8 grid gap-8 lg:grid-cols-5"><div class="lg:col-span-3">${gallery}</div>
+        <aside class="lg:col-span-2"><div class="card rounded-2xl border-r-4 border-r-amber-500 p-6 lg:sticky lg:top-24">
+          <p class="text-sm text-zinc-400">السعر</p><p class="mt-1 text-2xl font-extrabold text-amber-400">${s.price || "حسب الاتفاق"}</p>
+          <p class="mt-4 leading-8 text-zinc-300">${s.desc}</p>
+          <div class="mt-6 grid gap-2">
+            ${soon ? "" : (s.demoUrl ? `<a href="${s.demoUrl}" target="_blank" rel="noreferrer" class="btn gold !py-3.5">🚀 جرّب النسخة التجريبية</a>` : `<a data-wa="مرحباً، أرغب بمعاينة وتجربة: ${s.title}" class="btn gold !py-3.5">🚀 اطلب معاينة النظام</a>`)}
+            <button type="button" data-order class="btn ${soon ? "gold" : "ghost"} !py-3.5">${soon ? "سجّل اهتمامك" : "اطلب الآن"}</button>
+            <a data-wa="مرحباً، لدي استفسار عن: ${s.title}" class="btn wa !py-3.5"><i data-lucide="message-circle"></i> واتساب مباشرة</a></div>
+          ${s.demoUrl ? `<p class="mt-4 text-xs leading-6 text-zinc-500">النسخة التجريبية ببيانات وهمية، أضف واحذف بحرية. يُفضَّل فتحها من جهاز كمبيوتر لعرض القوائم بشكل أوضح، وتعمل على الهاتف أيضاً.</p>` : ""}
+        </div></aside></div>
+      <section class="mt-14"><h2 class="text-2xl font-extrabold">نبذة عن النظام</h2><p class="mt-4 max-w-3xl whitespace-pre-line leading-8 text-zinc-300">${s.about || s.desc}</p></section>
+      ${s.features.length ? `<section class="mt-12"><h2 class="text-2xl font-extrabold">المزايا</h2><ul class="mt-5 grid gap-3 sm:grid-cols-2">${s.features.map(f => `<li class="card flex items-start gap-3 rounded-xl p-4"><span class="mt-0.5 text-emerald-400"><i data-lucide="check"></i></span><span class="leading-7 text-zinc-200">${f}</span></li>`).join("")}</ul></section>` : ""}
+      <section class="mt-12"><h2 class="text-2xl font-extrabold">الخدمات المرافقة</h2><ul class="mt-5 grid gap-3 sm:grid-cols-2">${svc.map(f => `<li class="flex items-start gap-3 rounded-xl border border-zinc-800 p-4"><span class="mt-0.5 text-amber-400"><i data-lucide="badge-check"></i></span><span class="leading-7 text-zinc-300">${f}</span></li>`).join("")}</ul></section>
+      <section class="mt-12"><h2 class="text-2xl font-extrabold">ماذا نقدّم بعد البيع</h2><div class="mt-5">${afterHTML}</div></section>
+      <section class="card mt-12 rounded-2xl p-6 text-center sm:p-10"><h2 class="text-2xl font-extrabold">جاهز لتبدأ؟</h2><p class="mt-2 text-zinc-400">عبّئ استمارة الطلب وتفتح لك محادثة واتساب جاهزة.</p><button type="button" data-order class="btn gold mt-5">اطلب الآن</button></section>
+      ${others.length ? `<section class="mt-12"><h2 class="text-2xl font-extrabold">أنظمة أخرى</h2><div class="mt-5 grid gap-4 md:grid-cols-3">${others.map(o => `<a href="#project/${o.id}" class="card flex items-center gap-4 rounded-2xl p-4"><span class="ic grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-amber-500/10 text-amber-400"><i data-lucide="${o.icon}"></i></span><span class="font-bold leading-snug">${o.title}</span></a>`).join("")}</div></section>` : ""}`;
+    box.querySelectorAll("[data-wa]").forEach(a => { a.href = wa(a.dataset.wa); a.target = "_blank"; a.rel = "noreferrer"; });
+    box.querySelectorAll("[data-order]").forEach(b => b.addEventListener("click", () => orderFor(s.title)));
+    if (imgs.length) {
+      let gi = 0; const gImg = $("gImg"), gLink = $("gLink"), cnt = $("gCnt"), th = [...box.querySelectorAll("[data-th]")];
+      const show = i => { gi = (i + imgs.length) % imgs.length; gImg.src = imgs[gi]; gLink.href = imgs[gi]; if (cnt) cnt.textContent = `${gi+1} / ${imgs.length}`;
+        th.forEach((t,k) => { t.classList.toggle("border-amber-500", k === gi); t.classList.toggle("border-zinc-800", k !== gi); }); };
+      th.forEach(t => t.addEventListener("click", () => show(+t.dataset.th)));
+      if ($("gPrev")) { $("gPrev").addEventListener("click", () => show(gi - 1)); $("gNext").addEventListener("click", () => show(gi + 1)); }
+      let x0 = null; const gm = $("gMain");
+      gm.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+      gm.addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 40) show(gi + (dx < 0 ? 1 : -1)); });
+      show(0);
+    }
+    lucide.createIcons();
+    return s;
+  }
+
+  // ===== قائمة الموبايل =====// ===== قائمة الموبايل =====
+  const menu = $("mobileMenu"), mb = $("menuBtn");
+  function setMenu(open) { menu.hidden = !open; mb.setAttribute("aria-expanded", String(open)); mb.innerHTML = `<i data-lucide="${open ? "x" : "menu"}"></i>`; lucide.createIcons(); }
+  const closeMenu = () => { if (!menu.hidden) setMenu(false); };
+  mb.addEventListener("click", () => setMenu(menu.hidden));
+  // ===== التنقل بين الصفحات (hash routing) =====
+  const PAGES = ["home","systems","solutions","founder","contact"];
+  const TITLES = {home:"",systems:"أنظمتنا | ",solutions:"الحلول والأمان | ",founder:"من نحن | ",contact:"تواصل معنا | "};
+  function route(){
+    let h = location.hash.slice(1), proj = null;
+    try { h = decodeURIComponent(h); } catch(e) {}
+    if (h.startsWith("project/")) { proj = renderProject(h.slice(8)); h = "project"; }
+    else if (!PAGES.includes(h)) h = "home";
+    document.querySelectorAll("[data-page]").forEach(el => { const on = el.dataset.page === h; el.hidden = !on; if(on){ el.classList.remove("pg"); void el.offsetWidth; el.classList.add("pg"); } });
+    const tab = h === "project" ? "systems" : h;
+    document.querySelectorAll("[data-tab]").forEach(a => { const on = a.dataset.tab === tab; a.classList.toggle("text-amber-400", on); a.classList.toggle("text-zinc-400", !on); if(on) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
+    document.title = h === "project" ? (proj ? decode(proj.title) + " | " : "") + "FALAH Technologies" : TITLES[h] + "FALAH Technologies — Build Smarter. Grow Faster.";
+    closeMenu(); window.scrollTo(0,0);
+  }
+  addEventListener("hashchange", route); route();
+
+  loadSheet();
+  lucide.createIcons();
+</script>
+</body>
+</html>
